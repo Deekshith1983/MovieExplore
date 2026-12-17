@@ -1,0 +1,43 @@
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.button,
+.activeFavourite,
+.watched {
+  padding: 11px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.button:hover {
+  background: var(--surface-hover);
+}
+
+.activeFavourite {
+  border-color: #dc5555;
+  background: #dc5555;
+  color: white;
+}
+
+.watched {
+  border-color: #269b68;
+  background: #269b68;
+  color: white;
+}
+
+.button:focus-visible,
+.activeFavourite:focus-visible,
+.watched:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
